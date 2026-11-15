@@ -230,7 +230,10 @@ export class TitleScene extends Phaser.Scene {
       this.lightningEffect.strike('intro_hero');
     });
 
+    const supportLink = document.getElementById('banquet-support');
+    supportLink?.removeAttribute('hidden');
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
+      supportLink?.setAttribute('hidden', '');
       this.lightningEffect.destroy();
     });
 
@@ -295,7 +298,7 @@ export class TitleScene extends Phaser.Scene {
     }
 
     // 6. Input handling
-    if (this.inputManager.isJustDown('CONFIRM')) {
+    if (document.activeElement?.id !== 'banquet-support' && this.inputManager.isJustDown('CONFIRM')) {
       this.handlePlayerAction();
     }
 

@@ -4,6 +4,28 @@
   padding: 0;
 }
 
+.banquet-support {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 0 12px;
+  border: 1px solid #b9896e80;
+  border-radius: 6px;
+  color: #eed7b0;
+  background: #1a111feF;
+  font-size: 12px;
+  text-decoration: none;
+  position: fixed;
+  z-index: 1;
+  right: max(12px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  font-family: Georgia, serif;
+}
+.banquet-support:hover { background: #312033; }
+.banquet-support:focus-visible { outline: 2px solid #eed7b0; outline-offset: 3px; }
+.banquet-support[hidden] { display: none; }
+
 html,
 body {
   width: 100%;
